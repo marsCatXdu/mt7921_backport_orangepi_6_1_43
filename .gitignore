@@ -1,0 +1,135 @@
+############################
+# Kernel build artifacts
+############################
+
+# Generated object files
+*.o
+*.ko
+*.mod
+*.mod.c
+*.mod.o
+*.symvers
+*.order
+
+# Kernel build metadata
+Module.symvers
+modules.order
+modules.builtin
+modules.builtin.modinfo
+
+# Temporary build files
+.*.cmd
+.tmp_versions/
+*.tmp
+
+# LLVM / GCC intermediate
+*.ll
+*.bc
+
+############################
+# Kbuild / Make artifacts
+############################
+
+# Generated dependency files
+*.d
+
+# Build output directories (common)
+build/
+out/
+output/
+obj/
+O/
+O.*
+
+############################
+# Kernel headers / trees
+############################
+
+# Do not accidentally commit kernel trees or headers
+linux/
+linux-*/
+kernel/
+kheaders/
+usr/
+
+############################
+# Cross-compile & toolchain
+############################
+
+# Toolchain dumps
+*.i
+*.s
+
+# Toolchain directories
+toolchain/
+cross/
+sdk/
+
+############################
+# Firmware blobs (optional)
+############################
+
+# Ignore unless intentionally versioned
+*.bin
+*.hex
+*.fw
+
+############################
+# Logs and traces
+############################
+
+*.log
+*.trace
+*.perf
+*.dmesg
+
+############################
+# Editors / IDEs
+############################
+
+# Vim
+*.swp
+*.swo
+*.swn
+*~
+
+# VS Code
+.vscode/
+
+# CLion / JetBrains
+.idea/
+cmake-build-*/
+
+# Emacs
+.#*
+#*#
+
+############################
+# OS / filesystem junk
+############################
+
+.DS_Store
+Thumbs.db
+
+############################
+# Debug & analysis tools
+############################
+
+# GDB
+gdb.txt
+core
+core.*
+
+# Coverage
+*.gcda
+*.gcno
+*.gcov
+
+############################
+# Packaging artifacts
+############################
+
+*.deb
+*.ipk
+*.rpm
+*.pkg.tar.*
